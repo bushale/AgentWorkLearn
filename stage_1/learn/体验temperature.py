@@ -31,7 +31,7 @@ def deepseek_chat(prompt: str, temperature: float):
 
 
 if __name__ == "__main__":
-    question = "写一个关于研究生毕业的广告词"
+    question = "写一段无骨鸡爪的推销词，要求生动有趣，吸引人。"
 
     print("==================== temperature = 0 第一次请求 ====================")
     res0_1 = deepseek_chat(question, temperature=0)
