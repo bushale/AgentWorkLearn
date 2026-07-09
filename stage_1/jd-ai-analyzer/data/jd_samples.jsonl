@@ -1,0 +1,20 @@
+{"id":"jd_001","text":"岗位：AI Agent 实习生。职责：参与基于 LangGraph 的智能体应用开发，接入企业知识库 RAG。要求熟悉 Python、Prompt Engineering，了解向量数据库。","expected":{"job_type":"实习","agent_related":true,"rag_related":true}}
+{"id":"jd_002","text":"岗位：Java 后端开发实习生。负责业务接口开发、MySQL 表设计和接口联调。要求熟悉 Java、Spring Boot、MySQL。","expected":{"job_type":"实习","agent_related":false,"rag_related":false}}
+{"id":"jd_003","text":"岗位：RAG 应用开发实习生。负责文档解析、Embedding、向量召回和重排链路优化。要求熟悉 Python，了解大模型 API。","expected":{"job_type":"实习","agent_related":false,"rag_related":true}}
+{"id":"jd_004","text":"岗位：LLM 应用开发实习生。参与工具调用、Function Calling 和多步任务编排能力建设，熟悉 Python 者优先。","expected":{"job_type":"实习","agent_related":true,"rag_related":false}}
+{"id":"jd_005","text":"岗位：数据分析实习生。负责业务数据看板、SQL 查询和指标分析，要求熟悉 Excel、SQL 和基础统计。","expected":{"job_type":"实习","agent_related":false,"rag_related":false}}
+{"id":"jd_006","text":"岗位：NLP 算法工程师校招。面向 2027 届毕业生，要求熟悉 Transformer、文本分类、序列标注和 PyTorch。","expected":{"job_type":"校招","agent_related":false,"rag_related":false}}
+{"id":"jd_007","text":"岗位：知识库问答系统实习生。负责企业文档切分、检索增强生成、答案引用和召回效果评估，要求 Python 基础扎实。","expected":{"job_type":"实习","agent_related":false,"rag_related":true}}
+{"id":"jd_008","text":"岗位：多模态算法工程师社招。要求 5 年以上算法经验，负责图文理解模型训练、评测和线上效果优化。","expected":{"job_type":"社招","agent_related":false,"rag_related":false}}
+{"id":"jd_009","text":"岗位：Agent 平台后端工程师。负责智能体平台的任务调度、工具注册、权限控制和运行日志，要求 3 年以上后端经验。","expected":{"job_type":"社招","agent_related":true,"rag_related":false}}
+{"id":"jd_010","text":"岗位：搜索推荐算法工程师校招。负责召回、排序、特征工程和 A/B 实验，要求熟悉机器学习基础。","expected":{"job_type":"校招","agent_related":false,"rag_related":false}}
+{"id":"jd_011","text":"岗位：Python 自动化测试实习生。负责接口自动化脚本、测试用例维护和 CI 流水线接入。","expected":{"job_type":"实习","agent_related":false,"rag_related":false}}
+{"id":"jd_012","text":"岗位：大模型应用开发工程师校招。参与 Agent 工作流、RAG 检索链路、Prompt 模板和模型效果评测。","expected":{"job_type":"校招","agent_related":true,"rag_related":true}}
+{"id":"jd_013","text":"岗位：前端开发实习生。负责运营后台页面开发，要求熟悉 Vue、TypeScript、组件化开发和接口联调。","expected":{"job_type":"实习","agent_related":false,"rag_related":false}}
+{"id":"jd_014","text":"岗位：AI 产品实习生。参与智能体产品需求调研、竞品分析和效果验收，了解大模型应用形态优先。","expected":{"job_type":"实习","agent_related":true,"rag_related":false}}
+{"id":"jd_015","text":"岗位：向量数据库开发工程师社招。负责向量索引、Embedding 存储、检索性能优化和分布式系统稳定性。","expected":{"job_type":"社招","agent_related":false,"rag_related":true}}
+{"id":"jd_016","text":"岗位：LangChain 应用实习生。参与工具调用链、知识库问答和自动化任务流搭建，熟悉 Python、FastAPI 加分。","expected":{"job_type":"实习","agent_related":true,"rag_related":true}}
+{"id":"jd_017","text":"岗位：计算机视觉算法实习生。负责目标检测数据清洗、模型训练和实验记录，要求熟悉 PyTorch。","expected":{"job_type":"实习","agent_related":false,"rag_related":false}}
+{"id":"jd_018","text":"岗位：大模型训练工程师社招。负责预训练数据处理、分布式训练、模型评测和推理性能优化，要求 3 年以上经验。","expected":{"job_type":"社招","agent_related":false,"rag_related":false}}
+{"id":"jd_019","text":"岗位：文档问答产品研发实习生。负责 PDF 解析、知识库构建、RAG 评测和回答可溯源能力建设。","expected":{"job_type":"实习","agent_related":false,"rag_related":true}}
+{"id":"jd_020","text":"岗位：企业微信机器人开发实习生。负责消息收发、审批提醒和定时任务，要求熟悉 Python Web 开发。","expected":{"job_type":"实习","agent_related":false,"rag_related":false}}
