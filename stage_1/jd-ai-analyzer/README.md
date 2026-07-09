@@ -43,7 +43,7 @@
 
 - Python 3.11
 - FastAPI：提供 HTTP API 和自动生成 `/docs`
-- Pydantic v1：定义请求、响应和 LLM 输出 schema
+- Pydantic：定义请求、响应和 LLM 输出 schema，兼容 v1/v2
 - requests：调用 OpenAI-compatible Chat Completions API
 - pytest：单元测试，不真实请求大模型
 - uvicorn：启动 FastAPI 服务

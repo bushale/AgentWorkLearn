@@ -1,6 +1,6 @@
 # JD Prompt Evaluation Report
 
-- Generated at: 2026-07-09 17:12:13
+- Generated at: 2026-07-09 20:55:42
 - Mode: mock
 - Sample count: 20
 - Prompt versions: v1_basic, v2_rules, v3_few_shot

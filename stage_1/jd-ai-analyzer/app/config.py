@@ -1,29 +1,36 @@
 from functools import lru_cache
+import os
 
-from pydantic import BaseSettings, Field
+from dotenv import load_dotenv
+from pydantic import BaseModel
 
 
-class Settings(BaseSettings):
+class Settings(BaseModel):
     """Runtime configuration loaded from environment variables or .env."""
 
     app_name: str = "jd-ai-analyzer"
-    llm_api_key: str = Field("", env="LLM_API_KEY")
-    llm_model: str = Field("your-model-name", env="LLM_MODEL")
-    llm_base_url: str = Field(
-        "https://api.openai.com/v1/chat/completions",
-        env="LLM_BASE_URL",
-    )
-    llm_timeout_seconds: int = Field(30, env="LLM_TIMEOUT_SECONDS")
-    llm_max_retries: int = Field(2, env="LLM_MAX_RETRIES")
-    llm_retry_delay_seconds: float = Field(0.5, env="LLM_RETRY_DELAY_SECONDS")
-    llm_temperature: float = Field(0.0, env="LLM_TEMPERATURE")
-
-    class Config:
-        env_file = ".env"
-        env_file_encoding = "utf-8"
-        case_sensitive = False
+    llm_api_key: str = ""
+    llm_model: str = "your-model-name"
+    llm_base_url: str = "https://api.openai.com/v1/chat/completions"
+    llm_timeout_seconds: int = 30
+    llm_max_retries: int = 2
+    llm_retry_delay_seconds: float = 0.5
+    llm_temperature: float = 0.0
 
 
 @lru_cache()
 def get_settings() -> Settings:
-    return Settings()
+    load_dotenv()
+    return Settings(
+        app_name=os.getenv("APP_NAME", "jd-ai-analyzer"),
+        llm_api_key=os.getenv("LLM_API_KEY", ""),
+        llm_model=os.getenv("LLM_MODEL", "your-model-name"),
+        llm_base_url=os.getenv(
+            "LLM_BASE_URL",
+            "https://api.openai.com/v1/chat/completions",
+        ),
+        llm_timeout_seconds=os.getenv("LLM_TIMEOUT_SECONDS", "30"),
+        llm_max_retries=os.getenv("LLM_MAX_RETRIES", "2"),
+        llm_retry_delay_seconds=os.getenv("LLM_RETRY_DELAY_SECONDS", "0.5"),
+        llm_temperature=os.getenv("LLM_TEMPERATURE", "0"),
+    )
