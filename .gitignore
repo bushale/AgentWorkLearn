@@ -1,0 +1,6 @@
+.env
+__pycache__/
+stage_0/llm-text-service/.pytest_cache/
+*.pyc
+stage_0/llm-text-service/logs/*.log
+stage_0/llm-text-service/logs/.gitkeep

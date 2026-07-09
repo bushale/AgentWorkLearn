@@ -1,0 +1,10 @@
+f = open("./filetest","w")
+f.write("hello world \n")
+f.write("hello you \n")
+f.close()
+
+f = open("./filetest","r")
+t1 = f.readline()
+t2 = f.readline()
+print(t1,t2)
+f.close()
